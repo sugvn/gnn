@@ -1,0 +1,81 @@
+flowchart TB
+    %% ==========================================================
+    %% BALANCED A4 LANDSCAPE LAYOUT (2 ROWS x 3 COLUMNS)
+    %% Aspect Ratio: ~1.4 : 1 (Ideal for A4 Landscape Sheets)
+    %% ==========================================================
+
+    %% ---------------- TOP ROW ----------------
+    subgraph ROW1 [" "]
+        direction LR
+
+        subgraph S1 ["1. Dataset Creation"]
+            direction TB
+            A1["Network Generator"] --> A2["Reference Solver"]
+            A2 --> A3["Quality Check"]
+            A3 --> A4[("Clean Dataset<br/>2,500 Graphs")]
+        end
+
+        subgraph S2 ["2. AI Models"]
+            direction TB
+            B1["Original GCN"]
+            B2["Improved GCN"]
+            B3["Graph Transformer"]
+        end
+
+        subgraph S3 ["3. Schedule Prediction"]
+            direction TB
+            C1["Predict Actions<br/>OFF / TAG / CG"]
+            C2["Battery Tracker"]
+            C3["Raw Schedule"]
+            C1 <--> C2
+            C1 --> C3
+        end
+
+        S1 ==>|"Train Data"| S2
+        S2 ==>|"Weights"| S3
+    end
+
+    %% ---------------- BOTTOM ROW ----------------
+    subgraph ROW2 [" "]
+        direction LR
+
+        subgraph S4 ["4. Rule Fixer & Checker"]
+            direction TB
+            D1["Schedule Fixer<br/>(Add CG Power & Resolve)"]
+            D2["Final Valid Schedule"]
+            D3{"Safety Checker"}
+            D1 --> D2
+            D2 --> D3
+        end
+
+        subgraph S5 ["5. Interactive Web App"]
+            direction TB
+            E1["Model Selector"]
+            E2["Live Network Map"]
+            E3["Time Slot Stepper"]
+            E4["Accuracy & Scores"]
+            E5["Download Schedule"]
+        end
+
+        S4 ==>|"Verified Schedule & Links"| S5
+    end
+
+    %% CONNECTION BETWEEN ROW 1 AND ROW 2
+    C3 ==>|"Raw Actions"| D1
+
+    %% ---------------- STYLING ----------------
+    style ROW1 fill:none,stroke:none
+    style ROW2 fill:none,stroke:none
+
+    classDef blueBox fill:#EBF8FF,stroke:#3182CE,stroke-width:2px,color:#2B6CB0;
+    classDef purpleBox fill:#FAF5FF,stroke:#805AD5,stroke-width:2px,color:#553C9A;
+    classDef greenBox fill:#F0FFF4,stroke:#38A169,stroke-width:2px,color:#22543D;
+    classDef orangeBox fill:#FFFAF0,stroke:#DD6B20,stroke-width:2px,color:#7B341E;
+    classDef tealBox fill:#E6FFFA,stroke:#319795,stroke-width:2px,color:#234E52;
+
+    class A1,A2,A3,A4 blueBox;
+    class B1,B2,B3 purpleBox;
+    class C1,C2,C3 greenBox;
+    class D1,D2,D3 orangeBox;
+    class E1,E2,E3,E4,E5 tealBox;
+

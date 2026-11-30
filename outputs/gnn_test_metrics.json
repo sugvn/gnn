@@ -1,0 +1,102 @@
+{
+  "baseline_model": {
+    "model_name": "Baseline GCN (2-layer GCNConv)",
+    "num_test_graphs": 375,
+    "total_decisions": 8024,
+    "accuracy": 0.614,
+    "macro_f1": 0.5308,
+    "per_class": {
+      "OFF": {
+        "precision": 0.708,
+        "recall": 0.7346,
+        "f1_score": 0.721,
+        "support": 4370
+      },
+      "TAG": {
+        "precision": 0.6027,
+        "recall": 0.5432,
+        "f1_score": 0.5714,
+        "support": 2502
+      },
+      "CG": {
+        "precision": 0.2899,
+        "recall": 0.3108,
+        "f1_score": 0.3,
+        "support": 1152
+      }
+    },
+    "confusion_matrix": [
+      [
+        3210,
+        627,
+        533
+      ],
+      [
+        799,
+        1359,
+        344
+      ],
+      [
+        525,
+        269,
+        358
+      ]
+    ],
+    "raw_valid_schedule_pct": 0.0,
+    "repaired_valid_schedule_pct": 33.6,
+    "raw_violation_rate": 0.4275,
+    "repaired_violation_rate": 0.0692,
+    "avg_latency_ms": 4.455,
+    "total_eval_time_s": 3.32
+  },
+  "improved_model": {
+    "model_name": "Improved GCN (3-layer ResGCN + LayerNorm)",
+    "num_test_graphs": 375,
+    "total_decisions": 8024,
+    "accuracy": 0.7641,
+    "macro_f1": 0.7215,
+    "per_class": {
+      "OFF": {
+        "precision": 0.8829,
+        "recall": 0.7421,
+        "f1_score": 0.8064,
+        "support": 4370
+      },
+      "TAG": {
+        "precision": 0.8432,
+        "recall": 0.8489,
+        "f1_score": 0.846,
+        "support": 2502
+      },
+      "CG": {
+        "precision": 0.417,
+        "recall": 0.6632,
+        "f1_score": 0.5121,
+        "support": 1152
+      }
+    },
+    "confusion_matrix": [
+      [
+        3243,
+        287,
+        840
+      ],
+      [
+        150,
+        2124,
+        228
+      ],
+      [
+        280,
+        108,
+        764
+      ]
+    ],
+    "raw_valid_schedule_pct": 10.13,
+    "repaired_valid_schedule_pct": 57.33,
+    "raw_violation_rate": 0.2091,
+    "repaired_violation_rate": 0.0351,
+    "avg_latency_ms": 6.881,
+    "total_eval_time_s": 4.24
+  }
+}

@@ -1,0 +1,2523 @@
+[
+  {
+    "attempt": 27,
+    "graph_id": "synth_1026",
+    "stage": "solver_exception",
+    "error": "MODEL_INVALID. Perhaps reduce input size?",
+    "params": {
+      "topo_type": "geometricr",
+      "cg_thresh": 0
+    }
+  },
+  {
+    "attempt": 38,
+    "graph_id": "synth_1036",
+    "stage": "solver_exception",
+    "error": "MODEL_INVALID. Perhaps reduce input size?",
+    "params": {
+      "topo_type": "random",
+      "cg_thresh": 20
+    }
+  },
+  {
+    "attempt": 54,
+    "graph_id": "synth_1051",
+    "stage": "solver_exception",
+    "error": "MODEL_INVALID. Perhaps reduce input size?",
+    "params": {
+      "topo_type": "random",
+      "cg_thresh": 30
+    }
+  },
+  {
+    "attempt": 68,
+    "graph_id": "synth_1064",
+    "stage": "solver_unsatisfiable",
+    "error": "Reference scheduler returned None/Empty schedule",
+    "params": {
+      "topo_type": "geometric",
+      "cg_thresh": 35
+    }
+  },
+  {
+    "attempt": 81,
+    "graph_id": "synth_1076",
+    "stage": "duplicate_rejection",
+    "error": "Duplicate graph fingerprint",
+    "params": {
+      "topo_type": "lattice",
+      "fingerprint": "cf3609fc9ee19f5a"
+    }
+  },
+  {
+    "attempt": 111,
+    "graph_id": "synth_1105",
+    "stage": "solver_exception",
+    "error": "MODEL_INVALID. Perhaps reduce input size?",
+    "params": {
+      "topo_type": "geometricr",
+      "cg_thresh": 0
+    }
+  },
+  {
+    "attempt": 148,
+    "graph_id": "synth_1141",
+    "stage": "duplicate_rejection",
+    "error": "Duplicate graph fingerprint",
+    "params": {
+      "topo_type": "geometric",
+      "fingerprint": "e50b884a7c207dd3"
+    }
+  },
+  {
+    "attempt": 173,
+    "graph_id": "synth_1165",
+    "stage": "solver_exception",
+    "error": "MODEL_INVALID. Perhaps reduce input size?",
+    "params": {
+      "topo_type": "lattice",
+      "cg_thresh": 0
+    }
+  },
+  {
+    "attempt": 187,
+    "graph_id": "synth_1178",
+    "stage": "solver_exception",
+    "error": "MODEL_INVALID. Perhaps reduce input size?",
+    "params": {
+      "topo_type": "geometricr",
+      "cg_thresh": 0
+    }
+  },
+  {
+    "attempt": 196,
+    "graph_id": "synth_1186",
+    "stage": "duplicate_rejection",
+    "error": "Duplicate graph fingerprint",
+    "params": {
+      "topo_type": "geometric",
+      "fingerprint": "7f16c9af034aba03"
+    }
+  },
+  {
+    "attempt": 202,
+    "graph_id": "synth_1191",
+    "stage": "duplicate_rejection",
+    "error": "Duplicate graph fingerprint",
+    "params": {
+      "topo_type": "random",
+      "fingerprint": "ea18ba0b4044a220"
+    }
+  },
+  {
+    "attempt": 207,
+    "graph_id": "synth_1195",
+    "stage": "solver_exception",
+    "error": "MODEL_INVALID. Perhaps reduce input size?",
+    "params": {
+      "topo_type": "geometricr",
+      "cg_thresh": 0
+    }
+  },
+  {
+    "attempt": 242,
+    "graph_id": "synth_1229",
+    "stage": "solver_exception",
+    "error": "MODEL_INVALID. Perhaps reduce input size?",
+    "params": {
+      "topo_type": "random",
+      "cg_thresh": 25
+    }
+  },
+  {
+    "attempt": 261,
+    "graph_id": "synth_1247",
+    "stage": "solver_unsatisfiable",
+    "error": "Reference scheduler returned None/Empty schedule",
+    "params": {
+      "topo_type": "lattice",
+      "cg_thresh": 35
+    }
+  },
+  {
+    "attempt": 265,
+    "graph_id": "synth_1250",
+    "stage": "duplicate_rejection",
+    "error": "Duplicate graph fingerprint",
+    "params": {
+      "topo_type": "lattice",
+      "fingerprint": "c9745a8f8dae0242"
+    }
+  },
+  {
+    "attempt": 273,
+    "graph_id": "synth_1257",
+    "stage": "solver_unsatisfiable",
+    "error": "Reference scheduler returned None/Empty schedule",
+    "params": {
+      "topo_type": "lattice",
+      "cg_thresh": 35
+    }
+  },
+  {
+    "attempt": 277,
+    "graph_id": "synth_1260",
+    "stage": "duplicate_rejection",
+    "error": "Duplicate graph fingerprint",
+    "params": {
+      "topo_type": "lattice",
+      "fingerprint": "e0e1f308e7551f71"
+    }
+  },
+  {
+    "attempt": 280,
+    "graph_id": "synth_1262",
+    "stage": "duplicate_rejection",
+    "error": "Duplicate graph fingerprint",
+    "params": {
+      "topo_type": "geometric",
+      "fingerprint": "7f16c9af034aba03"
+    }
+  },
+  {
+    "attempt": 291,
+    "graph_id": "synth_1272",
+    "stage": "duplicate_rejection",
+    "error": "Duplicate graph fingerprint",
+    "params": {
+      "topo_type": "geometricr",
+      "fingerprint": "e563f4349afe18e2"
+    }
+  },
+  {
+    "attempt": 293,
+    "graph_id": "synth_1273",
+    "stage": "duplicate_rejection",
+    "error": "Duplicate graph fingerprint",
+    "params": {
+      "topo_type": "lattice",
+      "fingerprint": "212245b55fd03654"
+    }
+  },
+  {
+    "attempt": 300,
+    "graph_id": "synth_1279",
+    "stage": "duplicate_rejection",
+    "error": "Duplicate graph fingerprint",
+    "params": {
+      "topo_type": "geometric",
+      "fingerprint": "30d3d020466df51d"
+    }
+  },
+  {
+    "attempt": 304,
+    "graph_id": "synth_1282",
+    "stage": "solver_exception",
+    "error": "MODEL_INVALID. Perhaps reduce input size?",
+    "params": {
+      "topo_type": "geometric",
+      "cg_thresh": 15
+    }
+  },
+  {
+    "attempt": 316,
+    "graph_id": "synth_1293",
+    "stage": "solver_exception",
+    "error": "MODEL_INVALID. Perhaps reduce input size?",
+    "params": {
+      "topo_type": "geometric",
+      "cg_thresh": 25
+    }
+  },
+  {
+    "attempt": 372,
+    "graph_id": "synth_1348",
+    "stage": "solver_exception",
+    "error": "MODEL_INVALID. Perhaps reduce input size?",
+    "params": {
+      "topo_type": "geometric",
+      "cg_thresh": 25
+    }
+  },
+  {
+    "attempt": 377,
+    "graph_id": "synth_1352",
+    "stage": "duplicate_rejection",
+    "error": "Duplicate graph fingerprint",
+    "params": {
+      "topo_type": "lattice",
+      "fingerprint": "ba8e8922495608f0"
+    }
+  },
+  {
+    "attempt": 402,
+    "graph_id": "synth_1376",
+    "stage": "duplicate_rejection",
+    "error": "Duplicate graph fingerprint",
+    "params": {
+      "topo_type": "random",
+      "fingerprint": "480c803e17c92367"
+    }
+  },
+  {
+    "attempt": 404,
+    "graph_id": "synth_1377",
+    "stage": "solver_exception",
+    "error": "MODEL_INVALID. Perhaps reduce input size?",
+    "params": {
+      "topo_type": "geometric",
+      "cg_thresh": 15
+    }
+  },
+  {
+    "attempt": 426,
+    "graph_id": "synth_1398",
+    "stage": "duplicate_rejection",
+    "error": "Duplicate graph fingerprint",
+    "params": {
+      "topo_type": "random",
+      "fingerprint": "ea18ba0b4044a220"
+    }
+  },
+  {
+    "attempt": 444,
+    "graph_id": "synth_1415",
+    "stage": "duplicate_rejection",
+    "error": "Duplicate graph fingerprint",
+    "params": {
+      "topo_type": "geometric",
+      "fingerprint": "7f16c9af034aba03"
+    }
+  },
+  {
+    "attempt": 453,
+    "graph_id": "synth_1423",
+    "stage": "duplicate_rejection",
+    "error": "Duplicate graph fingerprint",
+    "params": {
+      "topo_type": "lattice",
+      "fingerprint": "b19b4778536dd238"
+    }
+  },
+  {
+    "attempt": 460,
+    "graph_id": "synth_1429",
+    "stage": "solver_exception",
+    "error": "MODEL_INVALID. Perhaps reduce input size?",
+    "params": {
+      "topo_type": "geometric",
+      "cg_thresh": 35
+    }
+  },
+  {
+    "attempt": 477,
+    "graph_id": "synth_1445",
+    "stage": "duplicate_rejection",
+    "error": "Duplicate graph fingerprint",
+    "params": {
+      "topo_type": "lattice",
+      "fingerprint": "e6f9d269976dbf98"
+    }
+  },
+  {
+    "attempt": 484,
+    "graph_id": "synth_1451",
+    "stage": "solver_exception",
+    "error": "MODEL_INVALID. Perhaps reduce input size?",
+    "params": {
+      "topo_type": "geometric",
+      "cg_thresh": 0
+    }
+  },
+  {
+    "attempt": 485,
+    "graph_id": "synth_1451",
+    "stage": "duplicate_rejection",
+    "error": "Duplicate graph fingerprint",
+    "params": {
+      "topo_type": "lattice",
+      "fingerprint": "98e015706a52ef61"
+    }
+  },
+  {
+    "attempt": 504,
+    "graph_id": "synth_1469",
+    "stage": "duplicate_rejection",
+    "error": "Duplicate graph fingerprint",
+    "params": {
+      "topo_type": "geometric",
+      "fingerprint": "a116dc8b28d829dd"
+    }
+  },
+  {
+    "attempt": 505,
+    "graph_id": "synth_1469",
+    "stage": "solver_unsatisfiable",
+    "error": "Reference scheduler returned None/Empty schedule",
+    "params": {
+      "topo_type": "lattice",
+      "cg_thresh": 30
+    }
+  },
+  {
+    "attempt": 509,
+    "graph_id": "synth_1472",
+    "stage": "solver_exception",
+    "error": "MODEL_INVALID. Perhaps reduce input size?",
+    "params": {
+      "topo_type": "lattice",
+      "cg_thresh": 25
+    }
+  },
+  {
+    "attempt": 512,
+    "graph_id": "synth_1474",
+    "stage": "duplicate_rejection",
+    "error": "Duplicate graph fingerprint",
+    "params": {
+      "topo_type": "geometric",
+      "fingerprint": "bc6f6b7dc9bbcc2a"
+    }
+  },
+  {
+    "attempt": 513,
+    "graph_id": "synth_1474",
+    "stage": "solver_exception",
+    "error": "MODEL_INVALID. Perhaps reduce input size?",
+    "params": {
+      "topo_type": "lattice",
+      "cg_thresh": 35
+    }
+  },
+  {
+    "attempt": 529,
+    "graph_id": "synth_1489",
+    "stage": "solver_unsatisfiable",
+    "error": "Reference scheduler returned None/Empty schedule",
+    "params": {
+      "topo_type": "lattice",
+      "cg_thresh": 35
+    }
+  },
+  {
+    "attempt": 530,
+    "graph_id": "synth_1489",
+    "stage": "solver_exception",
+    "error": "MODEL_INVALID. Perhaps reduce input size?",
+    "params": {
+      "topo_type": "random",
+      "cg_thresh": 0
+    }
+  },
+  {
+    "attempt": 576,
+    "graph_id": "synth_1534",
+    "stage": "duplicate_rejection",
+    "error": "Duplicate graph fingerprint",
+    "params": {
+      "topo_type": "geometric",
+      "fingerprint": "bc6f6b7dc9bbcc2a"
+    }
+  },
+  {
+    "attempt": 577,
+    "graph_id": "synth_1534",
+    "stage": "duplicate_rejection",
+    "error": "Duplicate graph fingerprint",
+    "params": {
+      "topo_type": "lattice",
+      "fingerprint": "dbeb1ad5b73a038d"
+    }
+  },
+  {
+    "attempt": 581,
+    "graph_id": "synth_1537",
+    "stage": "duplicate_rejection",
+    "error": "Duplicate graph fingerprint",
+    "params": {
+      "topo_type": "lattice",
+      "fingerprint": "64a49859da98adda"
+    }
+  },
+  {
+    "attempt": 587,
+    "graph_id": "synth_1542",
+    "stage": "solver_exception",
+    "error": "MODEL_INVALID. Perhaps reduce input size?",
+    "params": {
+      "topo_type": "geometricr",
+      "cg_thresh": 0
+    }
+  },
+  {
+    "attempt": 592,
+    "graph_id": "synth_1546",
+    "stage": "duplicate_rejection",
+    "error": "Duplicate graph fingerprint",
+    "params": {
+      "topo_type": "geometric",
+      "fingerprint": "64e0b80b6066fa62"
+    }
+  },
+  {
+    "attempt": 618,
+    "graph_id": "synth_1571",
+    "stage": "solver_exception",
+    "error": "MODEL_INVALID. Perhaps reduce input size?",
+    "params": {
+      "topo_type": "random",
+      "cg_thresh": 25
+    }
+  },
+  {
+    "attempt": 625,
+    "graph_id": "synth_1577",
+    "stage": "solver_unsatisfiable",
+    "error": "Reference scheduler returned None/Empty schedule",
+    "params": {
+      "topo_type": "lattice",
+      "cg_thresh": 35
+    }
+  },
+  {
+    "attempt": 629,
+    "graph_id": "synth_1580",
+    "stage": "duplicate_rejection",
+    "error": "Duplicate graph fingerprint",
+    "params": {
+      "topo_type": "lattice",
+      "fingerprint": "cb7332f0b4a7fd8b"
+    }
+  },
+  {
+    "attempt": 641,
+    "graph_id": "synth_1591",
+    "stage": "duplicate_rejection",
+    "error": "Duplicate graph fingerprint",
+    "params": {
+      "topo_type": "lattice",
+      "fingerprint": "ad34d93e98de303d"
+    }
+  },
+  {
+    "attempt": 661,
+    "graph_id": "synth_1610",
+    "stage": "duplicate_rejection",
+    "error": "Duplicate graph fingerprint",
+    "params": {
+      "topo_type": "lattice",
+      "fingerprint": "e0e1f308e7551f71"
+    }
+  },
+  {
+    "attempt": 679,
+    "graph_id": "synth_1627",
+    "stage": "duplicate_rejection",
+    "error": "Duplicate graph fingerprint",
+    "params": {
+      "topo_type": "geometricr",
+      "fingerprint": "2ba083489dc4ae27"
+    }
+  },
+  {
+    "attempt": 686,
+    "graph_id": "synth_1633",
+    "stage": "duplicate_rejection",
+    "error": "Duplicate graph fingerprint",
+    "params": {
+      "topo_type": "random",
+      "fingerprint": "3d4f5e6fdf401cac"
+    }
+  },
+  {
+    "attempt": 715,
+    "graph_id": "synth_1661",
+    "stage": "duplicate_rejection",
+    "error": "Duplicate graph fingerprint",
+    "params": {
+      "topo_type": "geometricr",
+      "fingerprint": "7f16c9af034aba03"
+    }
+  },
+  {
+    "attempt": 717,
+    "graph_id": "synth_1662",
+    "stage": "duplicate_rejection",
+    "error": "Duplicate graph fingerprint",
+    "params": {
+      "topo_type": "lattice",
+      "fingerprint": "b19b4778536dd238"
+    }
+  },
+  {
+    "attempt": 721,
+    "graph_id": "synth_1665",
+    "stage": "duplicate_rejection",
+    "error": "Duplicate graph fingerprint",
+    "params": {
+      "topo_type": "lattice",
+      "fingerprint": "212245b55fd03654"
+    }
+  },
+  {
+    "attempt": 733,
+    "graph_id": "synth_1676",
+    "stage": "solver_exception",
+    "error": "MODEL_INVALID. Perhaps reduce input size?",
+    "params": {
+      "topo_type": "lattice",
+      "cg_thresh": 25
+    }
+  },
+  {
+    "attempt": 737,
+    "graph_id": "synth_1679",
+    "stage": "solver_exception",
+    "error": "MODEL_INVALID. Perhaps reduce input size?",
+    "params": {
+      "topo_type": "lattice",
+      "cg_thresh": 15
+    }
+  },
+  {
+    "attempt": 740,
+    "graph_id": "synth_1681",
+    "stage": "duplicate_rejection",
+    "error": "Duplicate graph fingerprint",
+    "params": {
+      "topo_type": "geometric",
+      "fingerprint": "cc6fc4a746f86e93"
+    }
+  },
+  {
+    "attempt": 753,
+    "graph_id": "synth_1693",
+    "stage": "solver_exception",
+    "error": "MODEL_INVALID. Perhaps reduce input size?",
+    "params": {
+      "topo_type": "lattice",
+      "cg_thresh": 35
+    }
+  },
+  {
+    "attempt": 779,
+    "graph_id": "synth_1718",
+    "stage": "duplicate_rejection",
+    "error": "Duplicate graph fingerprint",
+    "params": {
+      "topo_type": "geometricr",
+      "fingerprint": "e5f088384c6e20f6"
+    }
+  },
+  {
+    "attempt": 798,
+    "graph_id": "synth_1736",
+    "stage": "duplicate_rejection",
+    "error": "Duplicate graph fingerprint",
+    "params": {
+      "topo_type": "random",
+      "fingerprint": "b50eada47f206f2f"
+    }
+  },
+  {
+    "attempt": 821,
+    "graph_id": "synth_1758",
+    "stage": "solver_exception",
+    "error": "MODEL_INVALID. Perhaps reduce input size?",
+    "params": {
+      "topo_type": "lattice",
+      "cg_thresh": 15
+    }
+  },
+  {
+    "attempt": 824,
+    "graph_id": "synth_1760",
+    "stage": "solver_unsatisfiable",
+    "error": "Reference scheduler returned None/Empty schedule",
+    "params": {
+      "topo_type": "geometric",
+      "cg_thresh": 35
+    }
+  },
+  {
+    "attempt": 827,
+    "graph_id": "synth_1762",
+    "stage": "duplicate_rejection",
+    "error": "Duplicate graph fingerprint",
+    "params": {
+      "topo_type": "geometricr",
+      "fingerprint": "0d995446501fb6fb"
+    }
+  },
+  {
+    "attempt": 833,
+    "graph_id": "synth_1767",
+    "stage": "solver_exception",
+    "error": "MODEL_INVALID. Perhaps reduce input size?",
+    "params": {
+      "topo_type": "lattice",
+      "cg_thresh": 35
+    }
+  },
+  {
+    "attempt": 852,
+    "graph_id": "synth_1785",
+    "stage": "duplicate_rejection",
+    "error": "Duplicate graph fingerprint",
+    "params": {
+      "topo_type": "geometric",
+      "fingerprint": "39f497478eea21a4"
+    }
+  },
+  {
+    "attempt": 861,
+    "graph_id": "synth_1793",
+    "stage": "duplicate_rejection",
+    "error": "Duplicate graph fingerprint",
+    "params": {
+      "topo_type": "lattice",
+      "fingerprint": "217244e49372a142"
+    }
+  },
+  {
+    "attempt": 867,
+    "graph_id": "synth_1798",
+    "stage": "duplicate_rejection",
+    "error": "Duplicate graph fingerprint",
+    "params": {
+      "topo_type": "geometricr",
+      "fingerprint": "dc9219593a8f28c1"
+    }
+  },
+  {
+    "attempt": 871,
+    "graph_id": "synth_1801",
+    "stage": "duplicate_rejection",
+    "error": "Duplicate graph fingerprint",
+    "params": {
+      "topo_type": "geometricr",
+      "fingerprint": "bc6f6b7dc9bbcc2a"
+    }
+  },
+  {
+    "attempt": 873,
+    "graph_id": "synth_1802",
+    "stage": "duplicate_rejection",
+    "error": "Duplicate graph fingerprint",
+    "params": {
+      "topo_type": "lattice",
+      "fingerprint": "79cdd9b1edb4a16a"
+    }
+  },
+  {
+    "attempt": 876,
+    "graph_id": "synth_1804",
+    "stage": "solver_exception",
+    "error": "MODEL_INVALID. Perhaps reduce input size?",
+    "params": {
+      "topo_type": "geometric",
+      "cg_thresh": 25
+    }
+  },
+  {
+    "attempt": 887,
+    "graph_id": "synth_1814",
+    "stage": "duplicate_rejection",
+    "error": "Duplicate graph fingerprint",
+    "params": {
+      "topo_type": "geometricr",
+      "fingerprint": "dc9219593a8f28c1"
+    }
+  },
+  {
+    "attempt": 902,
+    "graph_id": "synth_1828",
+    "stage": "duplicate_rejection",
+    "error": "Duplicate graph fingerprint",
+    "params": {
+      "topo_type": "random",
+      "fingerprint": "c009d6de82683b7a"
+    }
+  },
+  {
+    "attempt": 917,
+    "graph_id": "synth_1842",
+    "stage": "duplicate_rejection",
+    "error": "Duplicate graph fingerprint",
+    "params": {
+      "topo_type": "lattice",
+      "fingerprint": "287bdb5eb05d784b"
+    }
+  },
+  {
+    "attempt": 920,
+    "graph_id": "synth_1844",
+    "stage": "topology_generation",
+    "error": "Failed to generate a connected graph in 10 tries.",
+    "params": {
+      "topo_type": "geometric",
+      "n_nodes": 6,
+      "n_tags": 8
+    }
+  },
+  {
+    "attempt": 924,
+    "graph_id": "synth_1847",
+    "stage": "duplicate_rejection",
+    "error": "Duplicate graph fingerprint",
+    "params": {
+      "topo_type": "geometric",
+      "fingerprint": "512396eca3f5c7ed"
+    }
+  },
+  {
+    "attempt": 942,
+    "graph_id": "synth_1864",
+    "stage": "solver_exception",
+    "error": "MODEL_INVALID. Perhaps reduce input size?",
+    "params": {
+      "topo_type": "random",
+      "cg_thresh": 20
+    }
+  },
+  {
+    "attempt": 947,
+    "graph_id": "synth_1868",
+    "stage": "duplicate_rejection",
+    "error": "Duplicate graph fingerprint",
+    "params": {
+      "topo_type": "geometricr",
+      "fingerprint": "5c8d6adc3e6f4828"
+    }
+  },
+  {
+    "attempt": 951,
+    "graph_id": "synth_1871",
+    "stage": "duplicate_rejection",
+    "error": "Duplicate graph fingerprint",
+    "params": {
+      "topo_type": "geometricr",
+      "fingerprint": "3366fd5c6c6f791d"
+    }
+  },
+  {
+    "attempt": 952,
+    "graph_id": "synth_1871",
+    "stage": "duplicate_rejection",
+    "error": "Duplicate graph fingerprint",
+    "params": {
+      "topo_type": "geometric",
+      "fingerprint": "b50eada47f206f2f"
+    }
+  },
+  {
+    "attempt": 953,
+    "graph_id": "synth_1871",
+    "stage": "solver_exception",
+    "error": "MODEL_INVALID. Perhaps reduce input size?",
+    "params": {
+      "topo_type": "lattice",
+      "cg_thresh": 35
+    }
+  },
+  {
+    "attempt": 959,
+    "graph_id": "synth_1876",
+    "stage": "duplicate_rejection",
+    "error": "Duplicate graph fingerprint",
+    "params": {
+      "topo_type": "geometricr",
+      "fingerprint": "7f16c9af034aba03"
+    }
+  },
+  {
+    "attempt": 965,
+    "graph_id": "synth_1881",
+    "stage": "duplicate_rejection",
+    "error": "Duplicate graph fingerprint",
+    "params": {
+      "topo_type": "lattice",
+      "fingerprint": "287bdb5eb05d784b"
+    }
+  },
+  {
+    "attempt": 993,
+    "graph_id": "synth_1908",
+    "stage": "duplicate_rejection",
+    "error": "Duplicate graph fingerprint",
+    "params": {
+      "topo_type": "lattice",
+      "fingerprint": "b19b4778536dd238"
+    }
+  },
+  {
+    "attempt": 996,
+    "graph_id": "synth_1910",
+    "stage": "duplicate_rejection",
+    "error": "Duplicate graph fingerprint",
+    "params": {
+      "topo_type": "geometric",
+      "fingerprint": "2ba083489dc4ae27"
+    }
+  },
+  {
+    "attempt": 1013,
+    "graph_id": "synth_1926",
+    "stage": "duplicate_rejection",
+    "error": "Duplicate graph fingerprint",
+    "params": {
+      "topo_type": "lattice",
+      "fingerprint": "4861c3a74ded0675"
+    }
+  },
+  {
+    "attempt": 1019,
+    "graph_id": "synth_1931",
+    "stage": "duplicate_rejection",
+    "error": "Duplicate graph fingerprint",
+    "params": {
+      "topo_type": "geometricr",
+      "fingerprint": "560fc3d6097ac230"
+    }
+  },
+  {
+    "attempt": 1028,
+    "graph_id": "synth_1939",
+    "stage": "duplicate_rejection",
+    "error": "Duplicate graph fingerprint",
+    "params": {
+      "topo_type": "geometric",
+      "fingerprint": "0d995446501fb6fb"
+    }
+  },
+  {
+    "attempt": 1038,
+    "graph_id": "synth_1948",
+    "stage": "duplicate_rejection",
+    "error": "Duplicate graph fingerprint",
+    "params": {
+      "topo_type": "random",
+      "fingerprint": "7563ca543574a6ff"
+    }
+  },
+  {
+    "attempt": 1039,
+    "graph_id": "synth_1948",
+    "stage": "duplicate_rejection",
+    "error": "Duplicate graph fingerprint",
+    "params": {
+      "topo_type": "geometricr",
+      "fingerprint": "8b923d03d2853ded"
+    }
+  },
+  {
+    "attempt": 1040,
+    "graph_id": "synth_1948",
+    "stage": "solver_exception",
+    "error": "MODEL_INVALID. Perhaps reduce input size?",
+    "params": {
+      "topo_type": "geometric",
+      "cg_thresh": 25
+    }
+  },
+  {
+    "attempt": 1041,
+    "graph_id": "synth_1948",
+    "stage": "duplicate_rejection",
+    "error": "Duplicate graph fingerprint",
+    "params": {
+      "topo_type": "lattice",
+      "fingerprint": "dbeb1ad5b73a038d"
+    }
+  },
+  {
+    "attempt": 1042,
+    "graph_id": "synth_1948",
+    "stage": "solver_exception",
+    "error": "MODEL_INVALID. Perhaps reduce input size?",
+    "params": {
+      "topo_type": "random",
+      "cg_thresh": 25
+    }
+  },
+  {
+    "attempt": 1057,
+    "graph_id": "synth_1962",
+    "stage": "duplicate_rejection",
+    "error": "Duplicate graph fingerprint",
+    "params": {
+      "topo_type": "lattice",
+      "fingerprint": "389125d333e18682"
+    }
+  },
+  {
+    "attempt": 1058,
+    "graph_id": "synth_1962",
+    "stage": "duplicate_rejection",
+    "error": "Duplicate graph fingerprint",
+    "params": {
+      "topo_type": "random",
+      "fingerprint": "305677a0fd978e1a"
+    }
+  },
+  {
+    "attempt": 1068,
+    "graph_id": "synth_1971",
+    "stage": "duplicate_rejection",
+    "error": "Duplicate graph fingerprint",
+    "params": {
+      "topo_type": "geometric",
+      "fingerprint": "3d4f5e6fdf401cac"
+    }
+  },
+  {
+    "attempt": 1069,
+    "graph_id": "synth_1971",
+    "stage": "duplicate_rejection",
+    "error": "Duplicate graph fingerprint",
+    "params": {
+      "topo_type": "lattice",
+      "fingerprint": "0ccfc0edcc0a7cf4"
+    }
+  },
+  {
+    "attempt": 1076,
+    "graph_id": "synth_1977",
+    "stage": "solver_exception",
+    "error": "MODEL_INVALID. Perhaps reduce input size?",
+    "params": {
+      "topo_type": "geometric",
+      "cg_thresh": 35
+    }
+  },
+  {
+    "attempt": 1079,
+    "graph_id": "synth_1979",
+    "stage": "duplicate_rejection",
+    "error": "Duplicate graph fingerprint",
+    "params": {
+      "topo_type": "geometricr",
+      "fingerprint": "cf3720e01235b284"
+    }
+  },
+  {
+    "attempt": 1085,
+    "graph_id": "synth_1984",
+    "stage": "duplicate_rejection",
+    "error": "Duplicate graph fingerprint",
+    "params": {
+      "topo_type": "lattice",
+      "fingerprint": "0eb03a2241993b3c"
+    }
+  },
+  {
+    "attempt": 1106,
+    "graph_id": "synth_2004",
+    "stage": "duplicate_rejection",
+    "error": "Duplicate graph fingerprint",
+    "params": {
+      "topo_type": "random",
+      "fingerprint": "f054cd066b096499"
+    }
+  },
+  {
+    "attempt": 1109,
+    "graph_id": "synth_2006",
+    "stage": "duplicate_rejection",
+    "error": "Duplicate graph fingerprint",
+    "params": {
+      "topo_type": "lattice",
+      "fingerprint": "b19b4778536dd238"
+    }
+  },
+  {
+    "attempt": 1115,
+    "graph_id": "synth_2011",
+    "stage": "duplicate_rejection",
+    "error": "Duplicate graph fingerprint",
+    "params": {
+      "topo_type": "geometricr",
+      "fingerprint": "dc9219593a8f28c1"
+    }
+  },
+  {
+    "attempt": 1119,
+    "graph_id": "synth_2014",
+    "stage": "solver_exception",
+    "error": "MODEL_INVALID. Perhaps reduce input size?",
+    "params": {
+      "topo_type": "geometricr",
+      "cg_thresh": 0
+    }
+  },
+  {
+    "attempt": 1121,
+    "graph_id": "synth_2015",
+    "stage": "duplicate_rejection",
+    "error": "Duplicate graph fingerprint",
+    "params": {
+      "topo_type": "lattice",
+      "fingerprint": "6198424ba7a78d67"
+    }
+  },
+  {
+    "attempt": 1124,
+    "graph_id": "synth_2017",
+    "stage": "solver_unsatisfiable",
+    "error": "Reference scheduler returned None/Empty schedule",
+    "params": {
+      "topo_type": "geometric",
+      "cg_thresh": 35
+    }
+  },
+  {
+    "attempt": 1125,
+    "graph_id": "synth_2017",
+    "stage": "duplicate_rejection",
+    "error": "Duplicate graph fingerprint",
+    "params": {
+      "topo_type": "lattice",
+      "fingerprint": "262b606b27438ce3"
+    }
+  },
+  {
+    "attempt": 1129,
+    "graph_id": "synth_2020",
+    "stage": "duplicate_rejection",
+    "error": "Duplicate graph fingerprint",
+    "params": {
+      "topo_type": "lattice",
+      "fingerprint": "b19b4778536dd238"
+    }
+  },
+  {
+    "attempt": 1135,
+    "graph_id": "synth_2025",
+    "stage": "duplicate_rejection",
+    "error": "Duplicate graph fingerprint",
+    "params": {
+      "topo_type": "geometricr",
+      "fingerprint": "e50b884a7c207dd3"
+    }
+  },
+  {
+    "attempt": 1152,
+    "graph_id": "synth_2041",
+    "stage": "duplicate_rejection",
+    "error": "Duplicate graph fingerprint",
+    "params": {
+      "topo_type": "geometric",
+      "fingerprint": "dc9219593a8f28c1"
+    }
+  },
+  {
+    "attempt": 1161,
+    "graph_id": "synth_2049",
+    "stage": "duplicate_rejection",
+    "error": "Duplicate graph fingerprint",
+    "params": {
+      "topo_type": "lattice",
+      "fingerprint": "8519bbe8973800d3"
+    }
+  },
+  {
+    "attempt": 1162,
+    "graph_id": "synth_2049",
+    "stage": "solver_unsatisfiable",
+    "error": "Reference scheduler returned None/Empty schedule",
+    "params": {
+      "topo_type": "random",
+      "cg_thresh": 35
+    }
+  },
+  {
+    "attempt": 1163,
+    "graph_id": "synth_2049",
+    "stage": "solver_exception",
+    "error": "MODEL_INVALID. Perhaps reduce input size?",
+    "params": {
+      "topo_type": "geometricr",
+      "cg_thresh": 0
+    }
+  },
+  {
+    "attempt": 1165,
+    "graph_id": "synth_2050",
+    "stage": "duplicate_rejection",
+    "error": "Duplicate graph fingerprint",
+    "params": {
+      "topo_type": "lattice",
+      "fingerprint": "98e015706a52ef61"
+    }
+  },
+  {
+    "attempt": 1167,
+    "graph_id": "synth_2051",
+    "stage": "duplicate_rejection",
+    "error": "Duplicate graph fingerprint",
+    "params": {
+      "topo_type": "geometricr",
+      "fingerprint": "8b923d03d2853ded"
+    }
+  },
+  {
+    "attempt": 1169,
+    "graph_id": "synth_2052",
+    "stage": "duplicate_rejection",
+    "error": "Duplicate graph fingerprint",
+    "params": {
+      "topo_type": "lattice",
+      "fingerprint": "39f497478eea21a4"
+    }
+  },
+  {
+    "attempt": 1173,
+    "graph_id": "synth_2055",
+    "stage": "solver_exception",
+    "error": "MODEL_INVALID. Perhaps reduce input size?",
+    "params": {
+      "topo_type": "lattice",
+      "cg_thresh": 25
+    }
+  },
+  {
+    "attempt": 1187,
+    "graph_id": "synth_2068",
+    "stage": "duplicate_rejection",
+    "error": "Duplicate graph fingerprint",
+    "params": {
+      "topo_type": "geometricr",
+      "fingerprint": "c712c20f6dca7d3f"
+    }
+  },
+  {
+    "attempt": 1192,
+    "graph_id": "synth_2072",
+    "stage": "solver_exception",
+    "error": "MODEL_INVALID. Perhaps reduce input size?",
+    "params": {
+      "topo_type": "geometric",
+      "cg_thresh": 35
+    }
+  },
+  {
+    "attempt": 1207,
+    "graph_id": "synth_2086",
+    "stage": "duplicate_rejection",
+    "error": "Duplicate graph fingerprint",
+    "params": {
+      "topo_type": "geometricr",
+      "fingerprint": "a2c3ae0566498082"
+    }
+  },
+  {
+    "attempt": 1237,
+    "graph_id": "synth_2115",
+    "stage": "duplicate_rejection",
+    "error": "Duplicate graph fingerprint",
+    "params": {
+      "topo_type": "lattice",
+      "fingerprint": "ba8e8922495608f0"
+    }
+  },
+  {
+    "attempt": 1245,
+    "graph_id": "synth_2122",
+    "stage": "duplicate_rejection",
+    "error": "Duplicate graph fingerprint",
+    "params": {
+      "topo_type": "lattice",
+      "fingerprint": "1cdeab8daf4cc6fd"
+    }
+  },
+  {
+    "attempt": 1248,
+    "graph_id": "synth_2124",
+    "stage": "duplicate_rejection",
+    "error": "Duplicate graph fingerprint",
+    "params": {
+      "topo_type": "geometric",
+      "fingerprint": "305677a0fd978e1a"
+    }
+  },
+  {
+    "attempt": 1249,
+    "graph_id": "synth_2124",
+    "stage": "solver_exception",
+    "error": "MODEL_INVALID. Perhaps reduce input size?",
+    "params": {
+      "topo_type": "lattice",
+      "cg_thresh": 15
+    }
+  },
+  {
+    "attempt": 1255,
+    "graph_id": "synth_2129",
+    "stage": "duplicate_rejection",
+    "error": "Duplicate graph fingerprint",
+    "params": {
+      "topo_type": "geometricr",
+      "fingerprint": "8b923d03d2853ded"
+    }
+  },
+  {
+    "attempt": 1270,
+    "graph_id": "synth_2143",
+    "stage": "solver_exception",
+    "error": "MODEL_INVALID. Perhaps reduce input size?",
+    "params": {
+      "topo_type": "random",
+      "cg_thresh": 0
+    }
+  },
+  {
+    "attempt": 1272,
+    "graph_id": "synth_2144",
+    "stage": "duplicate_rejection",
+    "error": "Duplicate graph fingerprint",
+    "params": {
+      "topo_type": "geometric",
+      "fingerprint": "7f16c9af034aba03"
+    }
+  },
+  {
+    "attempt": 1277,
+    "graph_id": "synth_2148",
+    "stage": "duplicate_rejection",
+    "error": "Duplicate graph fingerprint",
+    "params": {
+      "topo_type": "lattice",
+      "fingerprint": "6f8e28566f5c7444"
+    }
+  },
+  {
+    "attempt": 1284,
+    "graph_id": "synth_2154",
+    "stage": "solver_unsatisfiable",
+    "error": "Reference scheduler returned None/Empty schedule",
+    "params": {
+      "topo_type": "geometric",
+      "cg_thresh": 35
+    }
+  },
+  {
+    "attempt": 1296,
+    "graph_id": "synth_2165",
+    "stage": "solver_exception",
+    "error": "MODEL_INVALID. Perhaps reduce input size?",
+    "params": {
+      "topo_type": "geometric",
+      "cg_thresh": 15
+    }
+  },
+  {
+    "attempt": 1349,
+    "graph_id": "synth_2217",
+    "stage": "duplicate_rejection",
+    "error": "Duplicate graph fingerprint",
+    "params": {
+      "topo_type": "lattice",
+      "fingerprint": "43a19ca84030ee9b"
+    }
+  },
+  {
+    "attempt": 1360,
+    "graph_id": "synth_2227",
+    "stage": "duplicate_rejection",
+    "error": "Duplicate graph fingerprint",
+    "params": {
+      "topo_type": "geometric",
+      "fingerprint": "df9a3d502e875b35"
+    }
+  },
+  {
+    "attempt": 1369,
+    "graph_id": "synth_2235",
+    "stage": "duplicate_rejection",
+    "error": "Duplicate graph fingerprint",
+    "params": {
+      "topo_type": "lattice",
+      "fingerprint": "ea18ba0b4044a220"
+    }
+  },
+  {
+    "attempt": 1371,
+    "graph_id": "synth_2236",
+    "stage": "solver_exception",
+    "error": "MODEL_INVALID. Perhaps reduce input size?",
+    "params": {
+      "topo_type": "geometricr",
+      "cg_thresh": 0
+    }
+  },
+  {
+    "attempt": 1384,
+    "graph_id": "synth_2248",
+    "stage": "duplicate_rejection",
+    "error": "Duplicate graph fingerprint",
+    "params": {
+      "topo_type": "geometric",
+      "fingerprint": "e6228795e1b8a711"
+    }
+  },
+  {
+    "attempt": 1391,
+    "graph_id": "synth_2254",
+    "stage": "duplicate_rejection",
+    "error": "Duplicate graph fingerprint",
+    "params": {
+      "topo_type": "geometricr",
+      "fingerprint": "7f16c9af034aba03"
+    }
+  },
+  {
+    "attempt": 1398,
+    "graph_id": "synth_2260",
+    "stage": "duplicate_rejection",
+    "error": "Duplicate graph fingerprint",
+    "params": {
+      "topo_type": "random",
+      "fingerprint": "4d08d2b5a850a828"
+    }
+  },
+  {
+    "attempt": 1403,
+    "graph_id": "synth_2264",
+    "stage": "solver_exception",
+    "error": "MODEL_INVALID. Perhaps reduce input size?",
+    "params": {
+      "topo_type": "geometricr",
+      "cg_thresh": 0
+    }
+  },
+  {
+    "attempt": 1406,
+    "graph_id": "synth_2266",
+    "stage": "solver_unsatisfiable",
+    "error": "Reference scheduler returned None/Empty schedule",
+    "params": {
+      "topo_type": "random",
+      "cg_thresh": 30
+    }
+  },
+  {
+    "attempt": 1409,
+    "graph_id": "synth_2268",
+    "stage": "duplicate_rejection",
+    "error": "Duplicate graph fingerprint",
+    "params": {
+      "topo_type": "lattice",
+      "fingerprint": "262b606b27438ce3"
+    }
+  },
+  {
+    "attempt": 1418,
+    "graph_id": "synth_2276",
+    "stage": "duplicate_rejection",
+    "error": "Duplicate graph fingerprint",
+    "params": {
+      "topo_type": "random",
+      "fingerprint": "7f16c9af034aba03"
+    }
+  },
+  {
+    "attempt": 1446,
+    "graph_id": "synth_2303",
+    "stage": "duplicate_rejection",
+    "error": "Duplicate graph fingerprint",
+    "params": {
+      "topo_type": "random",
+      "fingerprint": "e50b884a7c207dd3"
+    }
+  },
+  {
+    "attempt": 1450,
+    "graph_id": "synth_2306",
+    "stage": "solver_exception",
+    "error": "MODEL_INVALID. Perhaps reduce input size?",
+    "params": {
+      "topo_type": "random",
+      "cg_thresh": 20
+    }
+  },
+  {
+    "attempt": 1451,
+    "graph_id": "synth_2306",
+    "stage": "duplicate_rejection",
+    "error": "Duplicate graph fingerprint",
+    "params": {
+      "topo_type": "geometricr",
+      "fingerprint": "7f16c9af034aba03"
+    }
+  },
+  {
+    "attempt": 1487,
+    "graph_id": "synth_2341",
+    "stage": "duplicate_rejection",
+    "error": "Duplicate graph fingerprint",
+    "params": {
+      "topo_type": "geometricr",
+      "fingerprint": "e50b884a7c207dd3"
+    }
+  },
+  {
+    "attempt": 1489,
+    "graph_id": "synth_2342",
+    "stage": "solver_exception",
+    "error": "MODEL_INVALID. Perhaps reduce input size?",
+    "params": {
+      "topo_type": "lattice",
+      "cg_thresh": 25
+    }
+  },
+  {
+    "attempt": 1493,
+    "graph_id": "synth_2345",
+    "stage": "duplicate_rejection",
+    "error": "Duplicate graph fingerprint",
+    "params": {
+      "topo_type": "lattice",
+      "fingerprint": "cf3609fc9ee19f5a"
+    }
+  },
+  {
+    "attempt": 1503,
+    "graph_id": "synth_2354",
+    "stage": "duplicate_rejection",
+    "error": "Duplicate graph fingerprint",
+    "params": {
+      "topo_type": "geometricr",
+      "fingerprint": "560fc3d6097ac230"
+    }
+  },
+  {
+    "attempt": 1513,
+    "graph_id": "synth_2363",
+    "stage": "duplicate_rejection",
+    "error": "Duplicate graph fingerprint",
+    "params": {
+      "topo_type": "lattice",
+      "fingerprint": "217244e49372a142"
+    }
+  },
+  {
+    "attempt": 1526,
+    "graph_id": "synth_2375",
+    "stage": "solver_exception",
+    "error": "MODEL_INVALID. Perhaps reduce input size?",
+    "params": {
+      "topo_type": "random",
+      "cg_thresh": 25
+    }
+  },
+  {
+    "attempt": 1529,
+    "graph_id": "synth_2377",
+    "stage": "duplicate_rejection",
+    "error": "Duplicate graph fingerprint",
+    "params": {
+      "topo_type": "lattice",
+      "fingerprint": "319280146faa7c2e"
+    }
+  },
+  {
+    "attempt": 1537,
+    "graph_id": "synth_2384",
+    "stage": "duplicate_rejection",
+    "error": "Duplicate graph fingerprint",
+    "params": {
+      "topo_type": "lattice",
+      "fingerprint": "9ce85012f0c888eb"
+    }
+  },
+  {
+    "attempt": 1546,
+    "graph_id": "synth_2392",
+    "stage": "solver_unsatisfiable",
+    "error": "Reference scheduler returned None/Empty schedule",
+    "params": {
+      "topo_type": "random",
+      "cg_thresh": 35
+    }
+  },
+  {
+    "attempt": 1559,
+    "graph_id": "synth_2404",
+    "stage": "duplicate_rejection",
+    "error": "Duplicate graph fingerprint",
+    "params": {
+      "topo_type": "geometricr",
+      "fingerprint": "51ab3e4caef4dc17"
+    }
+  },
+  {
+    "attempt": 1581,
+    "graph_id": "synth_2425",
+    "stage": "duplicate_rejection",
+    "error": "Duplicate graph fingerprint",
+    "params": {
+      "topo_type": "lattice",
+      "fingerprint": "d925cb230c6609c1"
+    }
+  },
+  {
+    "attempt": 1589,
+    "graph_id": "synth_2432",
+    "stage": "solver_exception",
+    "error": "MODEL_INVALID. Perhaps reduce input size?",
+    "params": {
+      "topo_type": "lattice",
+      "cg_thresh": 35
+    }
+  },
+  {
+    "attempt": 1593,
+    "graph_id": "synth_2435",
+    "stage": "duplicate_rejection",
+    "error": "Duplicate graph fingerprint",
+    "params": {
+      "topo_type": "lattice",
+      "fingerprint": "217244e49372a142"
+    }
+  },
+  {
+    "attempt": 1620,
+    "graph_id": "synth_2461",
+    "stage": "duplicate_rejection",
+    "error": "Duplicate graph fingerprint",
+    "params": {
+      "topo_type": "geometric",
+      "fingerprint": "adde71a61df40c0a"
+    }
+  },
+  {
+    "attempt": 1621,
+    "graph_id": "synth_2461",
+    "stage": "duplicate_rejection",
+    "error": "Duplicate graph fingerprint",
+    "params": {
+      "topo_type": "lattice",
+      "fingerprint": "8519bbe8973800d3"
+    }
+  },
+  {
+    "attempt": 1625,
+    "graph_id": "synth_2464",
+    "stage": "solver_unsatisfiable",
+    "error": "Reference scheduler returned None/Empty schedule",
+    "params": {
+      "topo_type": "lattice",
+      "cg_thresh": 35
+    }
+  },
+  {
+    "attempt": 1626,
+    "graph_id": "synth_2464",
+    "stage": "solver_unsatisfiable",
+    "error": "Reference scheduler returned None/Empty schedule",
+    "params": {
+      "topo_type": "random",
+      "cg_thresh": 35
+    }
+  },
+  {
+    "attempt": 1637,
+    "graph_id": "synth_2474",
+    "stage": "duplicate_rejection",
+    "error": "Duplicate graph fingerprint",
+    "params": {
+      "topo_type": "lattice",
+      "fingerprint": "21a9592ee3367cfa"
+    }
+  },
+  {
+    "attempt": 1641,
+    "graph_id": "synth_2477",
+    "stage": "duplicate_rejection",
+    "error": "Duplicate graph fingerprint",
+    "params": {
+      "topo_type": "lattice",
+      "fingerprint": "3fcaac4348fd2ea0"
+    }
+  },
+  {
+    "attempt": 1658,
+    "graph_id": "synth_2493",
+    "stage": "solver_unsatisfiable",
+    "error": "Reference scheduler returned None/Empty schedule",
+    "params": {
+      "topo_type": "random",
+      "cg_thresh": 30
+    }
+  },
+  {
+    "attempt": 1660,
+    "graph_id": "synth_2494",
+    "stage": "duplicate_rejection",
+    "error": "Duplicate graph fingerprint",
+    "params": {
+      "topo_type": "geometric",
+      "fingerprint": "c5d48085dc2792a5"
+    }
+  },
+  {
+    "attempt": 1671,
+    "graph_id": "synth_2504",
+    "stage": "duplicate_rejection",
+    "error": "Duplicate graph fingerprint",
+    "params": {
+      "topo_type": "geometricr",
+      "fingerprint": "ae83fb3dc0b73e8d"
+    }
+  },
+  {
+    "attempt": 1696,
+    "graph_id": "synth_2528",
+    "stage": "solver_exception",
+    "error": "MODEL_INVALID. Perhaps reduce input size?",
+    "params": {
+      "topo_type": "geometric",
+      "cg_thresh": 20
+    }
+  },
+  {
+    "attempt": 1712,
+    "graph_id": "synth_2543",
+    "stage": "solver_unsatisfiable",
+    "error": "Reference scheduler returned None/Empty schedule",
+    "params": {
+      "topo_type": "geometric",
+      "cg_thresh": 30
+    }
+  },
+  {
+    "attempt": 1717,
+    "graph_id": "synth_2547",
+    "stage": "duplicate_rejection",
+    "error": "Duplicate graph fingerprint",
+    "params": {
+      "topo_type": "lattice",
+      "fingerprint": "75cb8b57c6e68c5a"
+    }
+  },
+  {
+    "attempt": 1736,
+    "graph_id": "synth_2565",
+    "stage": "duplicate_rejection",
+    "error": "Duplicate graph fingerprint",
+    "params": {
+      "topo_type": "geometric",
+      "fingerprint": "5791b9b206ffdb9b"
+    }
+  },
+  {
+    "attempt": 1737,
+    "graph_id": "synth_2565",
+    "stage": "solver_exception",
+    "error": "MODEL_INVALID. Perhaps reduce input size?",
+    "params": {
+      "topo_type": "lattice",
+      "cg_thresh": 30
+    }
+  },
+  {
+    "attempt": 1758,
+    "graph_id": "synth_2585",
+    "stage": "solver_exception",
+    "error": "MODEL_INVALID. Perhaps reduce input size?",
+    "params": {
+      "topo_type": "random",
+      "cg_thresh": 0
+    }
+  },
+  {
+    "attempt": 1760,
+    "graph_id": "synth_2586",
+    "stage": "duplicate_rejection",
+    "error": "Duplicate graph fingerprint",
+    "params": {
+      "topo_type": "geometric",
+      "fingerprint": "436db576eb64756f"
+    }
+  },
+  {
+    "attempt": 1761,
+    "graph_id": "synth_2586",
+    "stage": "duplicate_rejection",
+    "error": "Duplicate graph fingerprint",
+    "params": {
+      "topo_type": "lattice",
+      "fingerprint": "512396eca3f5c7ed"
+    }
+  },
+  {
+    "attempt": 1765,
+    "graph_id": "synth_2589",
+    "stage": "duplicate_rejection",
+    "error": "Duplicate graph fingerprint",
+    "params": {
+      "topo_type": "lattice",
+      "fingerprint": "97cffb59784be6fc"
+    }
+  },
+  {
+    "attempt": 1769,
+    "graph_id": "synth_2592",
+    "stage": "duplicate_rejection",
+    "error": "Duplicate graph fingerprint",
+    "params": {
+      "topo_type": "lattice",
+      "fingerprint": "eb66d895e3cfa0d4"
+    }
+  },
+  {
+    "attempt": 1775,
+    "graph_id": "synth_2597",
+    "stage": "duplicate_rejection",
+    "error": "Duplicate graph fingerprint",
+    "params": {
+      "topo_type": "geometricr",
+      "fingerprint": "5791b9b206ffdb9b"
+    }
+  },
+  {
+    "attempt": 1780,
+    "graph_id": "synth_2601",
+    "stage": "duplicate_rejection",
+    "error": "Duplicate graph fingerprint",
+    "params": {
+      "topo_type": "geometric",
+      "fingerprint": "cfd1fc5fc27c2cd8"
+    }
+  },
+  {
+    "attempt": 1788,
+    "graph_id": "synth_2608",
+    "stage": "duplicate_rejection",
+    "error": "Duplicate graph fingerprint",
+    "params": {
+      "topo_type": "geometric",
+      "fingerprint": "d51ece21a0ce7a18"
+    }
+  },
+  {
+    "attempt": 1797,
+    "graph_id": "synth_2616",
+    "stage": "duplicate_rejection",
+    "error": "Duplicate graph fingerprint",
+    "params": {
+      "topo_type": "lattice",
+      "fingerprint": "112b9a9b2e1a39c7"
+    }
+  },
+  {
+    "attempt": 1805,
+    "graph_id": "synth_2623",
+    "stage": "duplicate_rejection",
+    "error": "Duplicate graph fingerprint",
+    "params": {
+      "topo_type": "lattice",
+      "fingerprint": "89132b5c598c7174"
+    }
+  },
+  {
+    "attempt": 1821,
+    "graph_id": "synth_2638",
+    "stage": "duplicate_rejection",
+    "error": "Duplicate graph fingerprint",
+    "params": {
+      "topo_type": "lattice",
+      "fingerprint": "a5a28a73397c27cd"
+    }
+  },
+  {
+    "attempt": 1825,
+    "graph_id": "synth_2641",
+    "stage": "duplicate_rejection",
+    "error": "Duplicate graph fingerprint",
+    "params": {
+      "topo_type": "lattice",
+      "fingerprint": "8dd13871ee32aea5"
+    }
+  },
+  {
+    "attempt": 1831,
+    "graph_id": "synth_2646",
+    "stage": "duplicate_rejection",
+    "error": "Duplicate graph fingerprint",
+    "params": {
+      "topo_type": "geometricr",
+      "fingerprint": "bc6f6b7dc9bbcc2a"
+    }
+  },
+  {
+    "attempt": 1848,
+    "graph_id": "synth_2662",
+    "stage": "duplicate_rejection",
+    "error": "Duplicate graph fingerprint",
+    "params": {
+      "topo_type": "geometric",
+      "fingerprint": "5c8d6adc3e6f4828"
+    }
+  },
+  {
+    "attempt": 1849,
+    "graph_id": "synth_2662",
+    "stage": "duplicate_rejection",
+    "error": "Duplicate graph fingerprint",
+    "params": {
+      "topo_type": "lattice",
+      "fingerprint": "92fe2028cfe390d7"
+    }
+  },
+  {
+    "attempt": 1853,
+    "graph_id": "synth_2665",
+    "stage": "duplicate_rejection",
+    "error": "Duplicate graph fingerprint",
+    "params": {
+      "topo_type": "lattice",
+      "fingerprint": "319280146faa7c2e"
+    }
+  },
+  {
+    "attempt": 1869,
+    "graph_id": "synth_2680",
+    "stage": "duplicate_rejection",
+    "error": "Duplicate graph fingerprint",
+    "params": {
+      "topo_type": "lattice",
+      "fingerprint": "1c821fabca4221b7"
+    }
+  },
+  {
+    "attempt": 1881,
+    "graph_id": "synth_2691",
+    "stage": "duplicate_rejection",
+    "error": "Duplicate graph fingerprint",
+    "params": {
+      "topo_type": "lattice",
+      "fingerprint": "4c5f127d8d75f6bd"
+    }
+  },
+  {
+    "attempt": 1885,
+    "graph_id": "synth_2694",
+    "stage": "solver_unsatisfiable",
+    "error": "Reference scheduler returned None/Empty schedule",
+    "params": {
+      "topo_type": "lattice",
+      "cg_thresh": 35
+    }
+  },
+  {
+    "attempt": 1896,
+    "graph_id": "synth_2704",
+    "stage": "duplicate_rejection",
+    "error": "Duplicate graph fingerprint",
+    "params": {
+      "topo_type": "geometric",
+      "fingerprint": "711b818695814384"
+    }
+  },
+  {
+    "attempt": 1901,
+    "graph_id": "synth_2708",
+    "stage": "duplicate_rejection",
+    "error": "Duplicate graph fingerprint",
+    "params": {
+      "topo_type": "lattice",
+      "fingerprint": "6198424ba7a78d67"
+    }
+  },
+  {
+    "attempt": 1909,
+    "graph_id": "synth_2715",
+    "stage": "duplicate_rejection",
+    "error": "Duplicate graph fingerprint",
+    "params": {
+      "topo_type": "lattice",
+      "fingerprint": "18748d7b519deecc"
+    }
+  },
+  {
+    "attempt": 1915,
+    "graph_id": "synth_2720",
+    "stage": "duplicate_rejection",
+    "error": "Duplicate graph fingerprint",
+    "params": {
+      "topo_type": "geometricr",
+      "fingerprint": "bc6f6b7dc9bbcc2a"
+    }
+  },
+  {
+    "attempt": 1916,
+    "graph_id": "synth_2720",
+    "stage": "solver_exception",
+    "error": "MODEL_INVALID. Perhaps reduce input size?",
+    "params": {
+      "topo_type": "geometric",
+      "cg_thresh": 0
+    }
+  },
+  {
+    "attempt": 1922,
+    "graph_id": "synth_2725",
+    "stage": "duplicate_rejection",
+    "error": "Duplicate graph fingerprint",
+    "params": {
+      "topo_type": "random",
+      "fingerprint": "3d4f5e6fdf401cac"
+    }
+  },
+  {
+    "attempt": 1931,
+    "graph_id": "synth_2733",
+    "stage": "solver_exception",
+    "error": "MODEL_INVALID. Perhaps reduce input size?",
+    "params": {
+      "topo_type": "geometricr",
+      "cg_thresh": 0
+    }
+  },
+  {
+    "attempt": 1944,
+    "graph_id": "synth_2745",
+    "stage": "solver_exception",
+    "error": "MODEL_INVALID. Perhaps reduce input size?",
+    "params": {
+      "topo_type": "geometric",
+      "cg_thresh": 15
+    }
+  },
+  {
+    "attempt": 1946,
+    "graph_id": "synth_2746",
+    "stage": "duplicate_rejection",
+    "error": "Duplicate graph fingerprint",
+    "params": {
+      "topo_type": "random",
+      "fingerprint": "711b818695814384"
+    }
+  },
+  {
+    "attempt": 1949,
+    "graph_id": "synth_2748",
+    "stage": "duplicate_rejection",
+    "error": "Duplicate graph fingerprint",
+    "params": {
+      "topo_type": "lattice",
+      "fingerprint": "512396eca3f5c7ed"
+    }
+  },
+  {
+    "attempt": 1952,
+    "graph_id": "synth_2750",
+    "stage": "duplicate_rejection",
+    "error": "Duplicate graph fingerprint",
+    "params": {
+      "topo_type": "geometric",
+      "fingerprint": "dbf9833ea8acfd6b"
+    }
+  },
+  {
+    "attempt": 1953,
+    "graph_id": "synth_2750",
+    "stage": "duplicate_rejection",
+    "error": "Duplicate graph fingerprint",
+    "params": {
+      "topo_type": "lattice",
+      "fingerprint": "3dba6acbc5b07f35"
+    }
+  },
+  {
+    "attempt": 1965,
+    "graph_id": "synth_2761",
+    "stage": "duplicate_rejection",
+    "error": "Duplicate graph fingerprint",
+    "params": {
+      "topo_type": "lattice",
+      "fingerprint": "c71997eca9b7f6e0"
+    }
+  },
+  {
+    "attempt": 1981,
+    "graph_id": "synth_2776",
+    "stage": "duplicate_rejection",
+    "error": "Duplicate graph fingerprint",
+    "params": {
+      "topo_type": "lattice",
+      "fingerprint": "0154ba9fdbfb253a"
+    }
+  },
+  {
+    "attempt": 1990,
+    "graph_id": "synth_2784",
+    "stage": "solver_exception",
+    "error": "MODEL_INVALID. Perhaps reduce input size?",
+    "params": {
+      "topo_type": "random",
+      "cg_thresh": 20
+    }
+  },
+  {
+    "attempt": 1998,
+    "graph_id": "synth_2791",
+    "stage": "solver_unsatisfiable",
+    "error": "Reference scheduler returned None/Empty schedule",
+    "params": {
+      "topo_type": "random",
+      "cg_thresh": 35
+    }
+  },
+  {
+    "attempt": 2004,
+    "graph_id": "synth_2796",
+    "stage": "solver_exception",
+    "error": "MODEL_INVALID. Perhaps reduce input size?",
+    "params": {
+      "topo_type": "geometric",
+      "cg_thresh": 0
+    }
+  },
+  {
+    "attempt": 2005,
+    "graph_id": "synth_2796",
+    "stage": "duplicate_rejection",
+    "error": "Duplicate graph fingerprint",
+    "params": {
+      "topo_type": "lattice",
+      "fingerprint": "4861c3a74ded0675"
+    }
+  },
+  {
+    "attempt": 2013,
+    "graph_id": "synth_2803",
+    "stage": "duplicate_rejection",
+    "error": "Duplicate graph fingerprint",
+    "params": {
+      "topo_type": "lattice",
+      "fingerprint": "62fdfdcdeafa9a38"
+    }
+  },
+  {
+    "attempt": 2014,
+    "graph_id": "synth_2803",
+    "stage": "duplicate_rejection",
+    "error": "Duplicate graph fingerprint",
+    "params": {
+      "topo_type": "random",
+      "fingerprint": "fb75bfc6c5589b8f"
+    }
+  },
+  {
+    "attempt": 2015,
+    "graph_id": "synth_2803",
+    "stage": "duplicate_rejection",
+    "error": "Duplicate graph fingerprint",
+    "params": {
+      "topo_type": "geometricr",
+      "fingerprint": "67a716a936c7758f"
+    }
+  },
+  {
+    "attempt": 2017,
+    "graph_id": "synth_2804",
+    "stage": "duplicate_rejection",
+    "error": "Duplicate graph fingerprint",
+    "params": {
+      "topo_type": "lattice",
+      "fingerprint": "0eb03a2241993b3c"
+    }
+  },
+  {
+    "attempt": 2018,
+    "graph_id": "synth_2804",
+    "stage": "duplicate_rejection",
+    "error": "Duplicate graph fingerprint",
+    "params": {
+      "topo_type": "random",
+      "fingerprint": "0b23f49153f9ceb1"
+    }
+  },
+  {
+    "attempt": 2025,
+    "graph_id": "synth_2810",
+    "stage": "solver_unsatisfiable",
+    "error": "Reference scheduler returned None/Empty schedule",
+    "params": {
+      "topo_type": "lattice",
+      "cg_thresh": 30
+    }
+  },
+  {
+    "attempt": 2029,
+    "graph_id": "synth_2813",
+    "stage": "duplicate_rejection",
+    "error": "Duplicate graph fingerprint",
+    "params": {
+      "topo_type": "lattice",
+      "fingerprint": "c71997eca9b7f6e0"
+    }
+  },
+  {
+    "attempt": 2032,
+    "graph_id": "synth_2815",
+    "stage": "duplicate_rejection",
+    "error": "Duplicate graph fingerprint",
+    "params": {
+      "topo_type": "geometric",
+      "fingerprint": "4f1a6103ae4aec77"
+    }
+  },
+  {
+    "attempt": 2035,
+    "graph_id": "synth_2817",
+    "stage": "duplicate_rejection",
+    "error": "Duplicate graph fingerprint",
+    "params": {
+      "topo_type": "geometricr",
+      "fingerprint": "711b818695814384"
+    }
+  },
+  {
+    "attempt": 2043,
+    "graph_id": "synth_2824",
+    "stage": "duplicate_rejection",
+    "error": "Duplicate graph fingerprint",
+    "params": {
+      "topo_type": "geometricr",
+      "fingerprint": "dc9219593a8f28c1"
+    }
+  },
+  {
+    "attempt": 2045,
+    "graph_id": "synth_2825",
+    "stage": "duplicate_rejection",
+    "error": "Duplicate graph fingerprint",
+    "params": {
+      "topo_type": "lattice",
+      "fingerprint": "18748d7b519deecc"
+    }
+  },
+  {
+    "attempt": 2063,
+    "graph_id": "synth_2842",
+    "stage": "duplicate_rejection",
+    "error": "Duplicate graph fingerprint",
+    "params": {
+      "topo_type": "geometricr",
+      "fingerprint": "677583102c8a1007"
+    }
+  },
+  {
+    "attempt": 2072,
+    "graph_id": "synth_2850",
+    "stage": "duplicate_rejection",
+    "error": "Duplicate graph fingerprint",
+    "params": {
+      "topo_type": "geometric",
+      "fingerprint": "7f16c9af034aba03"
+    }
+  },
+  {
+    "attempt": 2076,
+    "graph_id": "synth_2853",
+    "stage": "solver_exception",
+    "error": "MODEL_INVALID. Perhaps reduce input size?",
+    "params": {
+      "topo_type": "geometric",
+      "cg_thresh": 0
+    }
+  },
+  {
+    "attempt": 2077,
+    "graph_id": "synth_2853",
+    "stage": "duplicate_rejection",
+    "error": "Duplicate graph fingerprint",
+    "params": {
+      "topo_type": "lattice",
+      "fingerprint": "815f546b5188157a"
+    }
+  },
+  {
+    "attempt": 2081,
+    "graph_id": "synth_2856",
+    "stage": "duplicate_rejection",
+    "error": "Duplicate graph fingerprint",
+    "params": {
+      "topo_type": "lattice",
+      "fingerprint": "8e37f5fff0a601d5"
+    }
+  },
+  {
+    "attempt": 2085,
+    "graph_id": "synth_2859",
+    "stage": "duplicate_rejection",
+    "error": "Duplicate graph fingerprint",
+    "params": {
+      "topo_type": "lattice",
+      "fingerprint": "319280146faa7c2e"
+    }
+  },
+  {
+    "attempt": 2092,
+    "graph_id": "synth_2865",
+    "stage": "duplicate_rejection",
+    "error": "Duplicate graph fingerprint",
+    "params": {
+      "topo_type": "geometric",
+      "fingerprint": "cfd1fc5fc27c2cd8"
+    }
+  },
+  {
+    "attempt": 2100,
+    "graph_id": "synth_2872",
+    "stage": "solver_unsatisfiable",
+    "error": "Reference scheduler returned None/Empty schedule",
+    "params": {
+      "topo_type": "geometric",
+      "cg_thresh": 35
+    }
+  },
+  {
+    "attempt": 2101,
+    "graph_id": "synth_2872",
+    "stage": "duplicate_rejection",
+    "error": "Duplicate graph fingerprint",
+    "params": {
+      "topo_type": "lattice",
+      "fingerprint": "996397f4d2ece657"
+    }
+  },
+  {
+    "attempt": 2109,
+    "graph_id": "synth_2879",
+    "stage": "duplicate_rejection",
+    "error": "Duplicate graph fingerprint",
+    "params": {
+      "topo_type": "lattice",
+      "fingerprint": "7f208a59085362f1"
+    }
+  },
+  {
+    "attempt": 2111,
+    "graph_id": "synth_2880",
+    "stage": "duplicate_rejection",
+    "error": "Duplicate graph fingerprint",
+    "params": {
+      "topo_type": "geometricr",
+      "fingerprint": "f2ea9cfcdee0b347"
+    }
+  },
+  {
+    "attempt": 2136,
+    "graph_id": "synth_2904",
+    "stage": "duplicate_rejection",
+    "error": "Duplicate graph fingerprint",
+    "params": {
+      "topo_type": "geometric",
+      "fingerprint": "677583102c8a1007"
+    }
+  },
+  {
+    "attempt": 2137,
+    "graph_id": "synth_2904",
+    "stage": "duplicate_rejection",
+    "error": "Duplicate graph fingerprint",
+    "params": {
+      "topo_type": "lattice",
+      "fingerprint": "98e015706a52ef61"
+    }
+  },
+  {
+    "attempt": 2148,
+    "graph_id": "synth_2914",
+    "stage": "duplicate_rejection",
+    "error": "Duplicate graph fingerprint",
+    "params": {
+      "topo_type": "geometric",
+      "fingerprint": "0d995446501fb6fb"
+    }
+  },
+  {
+    "attempt": 2151,
+    "graph_id": "synth_2916",
+    "stage": "duplicate_rejection",
+    "error": "Duplicate graph fingerprint",
+    "params": {
+      "topo_type": "geometricr",
+      "fingerprint": "c712c20f6dca7d3f"
+    }
+  },
+  {
+    "attempt": 2157,
+    "graph_id": "synth_2921",
+    "stage": "duplicate_rejection",
+    "error": "Duplicate graph fingerprint",
+    "params": {
+      "topo_type": "lattice",
+      "fingerprint": "b19b4778536dd238"
+    }
+  },
+  {
+    "attempt": 2178,
+    "graph_id": "synth_2941",
+    "stage": "solver_exception",
+    "error": "MODEL_INVALID. Perhaps reduce input size?",
+    "params": {
+      "topo_type": "random",
+      "cg_thresh": 25
+    }
+  },
+  {
+    "attempt": 2181,
+    "graph_id": "synth_2943",
+    "stage": "solver_unsatisfiable",
+    "error": "Reference scheduler returned None/Empty schedule",
+    "params": {
+      "topo_type": "lattice",
+      "cg_thresh": 30
+    }
+  },
+  {
+    "attempt": 2182,
+    "graph_id": "synth_2943",
+    "stage": "duplicate_rejection",
+    "error": "Duplicate graph fingerprint",
+    "params": {
+      "topo_type": "random",
+      "fingerprint": "30d3d020466df51d"
+    }
+  },
+  {
+    "attempt": 2184,
+    "graph_id": "synth_2944",
+    "stage": "solver_exception",
+    "error": "MODEL_INVALID. Perhaps reduce input size?",
+    "params": {
+      "topo_type": "geometric",
+      "cg_thresh": 30
+    }
+  },
+  {
+    "attempt": 2185,
+    "graph_id": "synth_2944",
+    "stage": "duplicate_rejection",
+    "error": "Duplicate graph fingerprint",
+    "params": {
+      "topo_type": "lattice",
+      "fingerprint": "3e53bd6c2c08f9e1"
+    }
+  },
+  {
+    "attempt": 2189,
+    "graph_id": "synth_2947",
+    "stage": "duplicate_rejection",
+    "error": "Duplicate graph fingerprint",
+    "params": {
+      "topo_type": "lattice",
+      "fingerprint": "ea18ba0b4044a220"
+    }
+  },
+  {
+    "attempt": 2213,
+    "graph_id": "synth_2970",
+    "stage": "duplicate_rejection",
+    "error": "Duplicate graph fingerprint",
+    "params": {
+      "topo_type": "lattice",
+      "fingerprint": "c263f5c75f8e6c7c"
+    }
+  },
+  {
+    "attempt": 2218,
+    "graph_id": "synth_2974",
+    "stage": "solver_exception",
+    "error": "MODEL_INVALID. Perhaps reduce input size?",
+    "params": {
+      "topo_type": "random",
+      "cg_thresh": 30
+    }
+  },
+  {
+    "attempt": 2222,
+    "graph_id": "synth_2977",
+    "stage": "solver_unsatisfiable",
+    "error": "Reference scheduler returned None/Empty schedule",
+    "params": {
+      "topo_type": "random",
+      "cg_thresh": 35
+    }
+  },
+  {
+    "attempt": 2223,
+    "graph_id": "synth_2977",
+    "stage": "solver_exception",
+    "error": "MODEL_INVALID. Perhaps reduce input size?",
+    "params": {
+      "topo_type": "geometricr",
+      "cg_thresh": 0
+    }
+  },
+  {
+    "attempt": 2225,
+    "graph_id": "synth_2978",
+    "stage": "solver_exception",
+    "error": "MODEL_INVALID. Perhaps reduce input size?",
+    "params": {
+      "topo_type": "lattice",
+      "cg_thresh": 15
+    }
+  },
+  {
+    "attempt": 2229,
+    "graph_id": "synth_2981",
+    "stage": "duplicate_rejection",
+    "error": "Duplicate graph fingerprint",
+    "params": {
+      "topo_type": "lattice",
+      "fingerprint": "99a038ee3c0edf6e"
+    }
+  },
+  {
+    "attempt": 2233,
+    "graph_id": "synth_2984",
+    "stage": "duplicate_rejection",
+    "error": "Duplicate graph fingerprint",
+    "params": {
+      "topo_type": "lattice",
+      "fingerprint": "1fde10cdc1adddb4"
+    }
+  },
+  {
+    "attempt": 2237,
+    "graph_id": "synth_2987",
+    "stage": "duplicate_rejection",
+    "error": "Duplicate graph fingerprint",
+    "params": {
+      "topo_type": "lattice",
+      "fingerprint": "ea18ba0b4044a220"
+    }
+  },
+  {
+    "attempt": 2244,
+    "graph_id": "synth_2993",
+    "stage": "duplicate_rejection",
+    "error": "Duplicate graph fingerprint",
+    "params": {
+      "topo_type": "geometric",
+      "fingerprint": "68b996be230be913"
+    }
+  },
+  {
+    "attempt": 2249,
+    "graph_id": "synth_2997",
+    "stage": "solver_unsatisfiable",
+    "error": "Reference scheduler returned None/Empty schedule",
+    "params": {
+      "topo_type": "lattice",
+      "cg_thresh": 35
+    }
+  }
+]

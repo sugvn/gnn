@@ -1,0 +1,59 @@
+{
+  "dataset_name": "expanded_dataset.pt",
+  "total_graphs": 2500,
+  "original_graphs_count": 500,
+  "additional_graphs_count": 2000,
+  "total_active_nodes": 22962,
+  "total_hosted_tags": 17216,
+  "total_schedule_slots": 6161,
+  "action_distribution": {
+    "OFF": 30720,
+    "TAG": 17216,
+    "CG": 7836
+  },
+  "splits": {
+    "train_graphs_count": 1750,
+    "val_graphs_count": 375,
+    "test_graphs_count": 375,
+    "train_pct": 70.0,
+    "val_pct": 15.0,
+    "test_pct": 15.0,
+    "seed": 42,
+    "train_sample_ids": [
+      "synth_2267",
+      "synth_0418",
+      "synth_2659",
+      "synth_2757",
+      "synth_1723",
+      "synth_1565",
+      "synth_2248",
+      "synth_1034",
+      "synth_1935",
+      "synth_2594"
+    ],
+    "val_sample_ids": [
+      "synth_2508",
+      "synth_2738",
+      "synth_0314",
+      "synth_2638",
+      "synth_1441",
+      "synth_2197",
+      "synth_1801",
+      "synth_1241",
+      "synth_1387",
+      "synth_0217"
+    ],
+    "test_sample_ids": [
+      "synth_1152",
+      "synth_2873",
+      "synth_1516",
+      "synth_2186",
+      "synth_1860",
+      "synth_1234",
+      "synth_0102",
+      "synth_2188",
+      "synth_1225",
+      "synth_1165"
+    ]
+  }
+}

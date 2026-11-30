@@ -1,0 +1,8 @@
+Metric,Baseline GCN,Improved GCN,Graph Transformer
+Model Architecture,Baseline GCN (2-Layer GCNConv),Improved GCN (3-Layer ResGCN + LayerNorm),Graph Transformer (4-Layer 4-Head Transformer-GNN)
+Overall Classification Accuracy,60.79%,75.05%,83.57%
+Macro-F1 Score,0.5284,0.7066,0.7519
+TAG F1-Score,0.5616,0.8323,0.8814
+CG F1-Score,0.3107,0.4911,0.6359
+OFF F1-Score,0.7128,0.7963,0.8785
+Average Inference Latency (ms),3.83 ms,5.58 ms,8.43 ms

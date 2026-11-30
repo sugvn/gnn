@@ -1,0 +1,11 @@
+Metric,Baseline GCN,Improved GCN,Improvement / Change
+Model Architecture,Baseline GCN (2-layer GCNConv),Improved GCN (3-layer ResGCN + LayerNorm),Enhanced Residual GCN + LayerNorm
+Overall Classification Accuracy,61.40%,76.41%,+15.01%
+Macro-F1 Score,0.5308,0.7215,+0.1907
+TAG F1-Score,0.5714,0.8460,+0.2746
+CG F1-Score,0.3000,0.5121,+0.2121
+OFF F1-Score,0.7210,0.8064,+0.0854
+Raw GNN Valid Schedule %,0.0%,10.1%,+10.1%
+Repaired Valid Schedule %,33.6%,57.3%,100.0% (Fully Validated)
+Raw Constraint Violation Rate,42.75%,20.91%,-21.84%
+Average Inference Latency (ms),4.46 ms,6.88 ms,+2.43 ms

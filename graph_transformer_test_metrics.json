@@ -1,0 +1,152 @@
+{
+  "baseline_model": {
+    "model_name": "Baseline GCN (2-Layer GCNConv)",
+    "num_test_graphs": 375,
+    "total_decisions": 8449,
+    "accuracy": 0.6079,
+    "macro_f1": 0.5284,
+    "per_class": {
+      "OFF": {
+        "precision": 0.7095,
+        "recall": 0.7161,
+        "f1_score": 0.7128,
+        "support": 4632
+      },
+      "TAG": {
+        "precision": 0.5767,
+        "recall": 0.5472,
+        "f1_score": 0.5616,
+        "support": 2617
+      },
+      "CG": {
+        "precision": 0.2998,
+        "recall": 0.3225,
+        "f1_score": 0.3107,
+        "support": 1200
+      }
+    },
+    "confusion_matrix": [
+      [
+        3317,
+        758,
+        557
+      ],
+      [
+        838,
+        1432,
+        347
+      ],
+      [
+        520,
+        293,
+        387
+      ]
+    ],
+    "raw_valid_schedule_pct": 0.27,
+    "repaired_valid_schedule_pct": 31.2,
+    "raw_violation_rate": 0.4503,
+    "repaired_violation_rate": 0.074,
+    "avg_latency_ms": 3.831,
+    "total_eval_time_s": 2.66
+  },
+  "improved_model": {
+    "model_name": "Improved GCN (3-Layer ResGCN + LayerNorm)",
+    "num_test_graphs": 375,
+    "total_decisions": 8449,
+    "accuracy": 0.7505,
+    "macro_f1": 0.7066,
+    "per_class": {
+      "OFF": {
+        "precision": 0.8757,
+        "recall": 0.7301,
+        "f1_score": 0.7963,
+        "support": 4632
+      },
+      "TAG": {
+        "precision": 0.8301,
+        "recall": 0.8345,
+        "f1_score": 0.8323,
+        "support": 2617
+      },
+      "CG": {
+        "precision": 0.3962,
+        "recall": 0.6458,
+        "f1_score": 0.4911,
+        "support": 1200
+      }
+    },
+    "confusion_matrix": [
+      [
+        3382,
+        335,
+        915
+      ],
+      [
+        167,
+        2184,
+        266
+      ],
+      [
+        313,
+        112,
+        775
+      ]
+    ],
+    "raw_valid_schedule_pct": 5.6,
+    "repaired_valid_schedule_pct": 58.67,
+    "raw_violation_rate": 0.222,
+    "repaired_violation_rate": 0.0376,
+    "avg_latency_ms": 5.584,
+    "total_eval_time_s": 3.29
+  },
+  "graph_transformer": {
+    "model_name": "Graph Transformer (4-Layer 4-Head Transformer-GNN)",
+    "num_test_graphs": 375,
+    "total_decisions": 8449,
+    "accuracy": 0.7357,
+    "macro_f1": 0.6819,
+    "per_class": {
+      "OFF": {
+        "precision": 0.8537,
+        "recall": 0.7155,
+        "f1_score": 0.7785,
+        "support": 4632
+      },
+      "TAG": {
+        "precision": 0.8019,
+        "recall": 0.8632,
+        "f1_score": 0.8314,
+        "support": 2617
+      },
+      "CG": {
+        "precision": 0.3674,
+        "recall": 0.5358,
+        "f1_score": 0.4359,
+        "support": 1200
+      }
+    },
+    "confusion_matrix": [
+      [
+        3314,
+        393,
+        925
+      ],
+      [
+        176,
+        2259,
+        182
+      ],
+      [
+        392,
+        165,
+        643
+      ]
+    ],
+    "raw_valid_schedule_pct": 3.73,
+    "repaired_valid_schedule_pct": 54.13,
+    "raw_violation_rate": 0.2758,
+    "repaired_violation_rate": 0.0412,
+    "avg_latency_ms": 8.433,
+    "total_eval_time_s": 4.22
+  }
+}
